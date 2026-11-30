@@ -1,0 +1,140 @@
+iftitah{
+
+    // ==========================================
+    // 1. DECLARATION ERRORS
+    // ==========================================
+
+    // ERROR: Missing arrow (->)
+    adad .age 20;
+
+    // ERROR: Missing comma between variables
+    adad .first -> 10 .second -> 20;
+
+    // ERROR: Missing semicolon before next declaration
+    adad .third -> 30
+    adad .fourth -> 40;
+
+    // ERROR: Missing variable identifier after data type
+    adad -> 50;
+
+
+    // ==========================================
+    // 2. INITIALIZATION ERRORS
+    // ==========================================
+
+    // ERROR: Missing arrow in initialization
+    .age 25;
+
+    // ERROR: Missing comma between identifiers
+    .a .b -> 15;
+
+    // ERROR: Multiple separate assignments in one statement
+    .a -> 10, .b -> 20;
+
+
+    // ==========================================
+    // 3. ARITHMETIC EXPRESSION ERRORS
+    // ==========================================
+
+    // ERROR: Missing operand after +
+    adad .sum -> 10 + ;
+
+    // ERROR: Missing operand after *
+    adad .product -> 5 * ;
+
+    // ERROR: Unclosed parenthesized expression
+    adad .answer -> (10 + 5;
+
+    // ERROR: String used with arithmetic multiplication
+    jumla .text -> "Hello" * 2;
+
+
+    // ==========================================
+    // 4. INPUT / OUTPUT ERRORS
+    // ==========================================
+
+    // ERROR: Missing value inside output
+    ikhraj();
+
+    // ERROR: Missing closing parenthesis
+    ikhraj("Hello";
+
+    // ERROR: Missing semicolon after output
+    ikhraj("Missing semicolon")
+    adad .next -> 100;
+
+    // ERROR: Input expects a string literal, not an identifier
+    indraj(;
+
+    // ==========================================
+    // 5. MUTABADIL / DEGAR ERRORS
+    // ==========================================
+
+    // ERROR: mutabadil without a preceding shart
+    mutabadil(.age == 20){
+        ikhraj("Orphan mutabadil");
+    }
+    degar{
+        ikhraj("Orphan degar");
+    }
+
+    // ERROR: mutabadil chain is not followed by degar
+    shart(.age == 30){
+        ikhraj("Condition A");
+    }
+    mutabadil(.age == 40){
+        ikhraj("Condition B");
+    }
+
+    // ==========================================
+    // 6. CONDITION ERRORS
+    // ==========================================
+
+    // ERROR: Condition has no comparison or logical operator
+    shart(.age){
+        ikhraj("Invalid condition");
+    }
+
+    // ERROR: Missing right-hand operand
+    shart(.age > ){
+        ikhraj("Missing operand");
+    }
+
+    // ERROR: Missing opening parenthesis after shart
+    shart .age > 10){
+        ikhraj("Missing parenthesis");
+    }
+
+    // ==========================================
+    // 7. LOOP ERRORS
+    // ==========================================
+
+    // ERROR: Invalid counter; constant instead of variable
+    dohrao(.i -> 0; .i < 5; .i -> 10){
+        ikhraj(.i);
+    }
+
+    // ERROR: Missing arithmetic operator in counter
+    dohrao(.i -> 0; .i < 5; .i -> .i 2){
+        ikhraj(.i);
+    }
+
+    // ERROR: Missing semicolon after loop initialization
+    dohrao(.i -> 0 .i < 5; .i -> .i + 1){
+        ikhraj(.i);
+    }
+
+    // ==========================================
+    // 8. BLOCK ERRORS
+    // ==========================================
+
+    // ERROR: Missing opening brace after shart
+    shart(.age > 60)
+        ikhraj("Missing opening brace");
+    }
+
+}
+ikhtitam
+
+// ERROR: Code after ikhtitam
+adad .extra -> 99;

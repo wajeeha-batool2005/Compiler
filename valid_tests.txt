@@ -1,0 +1,88 @@
+iftitah{
+
+    // Variables and Data Types
+    adad .age -> 20;
+    adad .count -> 5;
+    asharia .price -> 99.99;
+    asharia .number -> 12345.12345;
+    jumla .name -> "Ali";
+
+    // Multiple variables sharing one value
+    adad .a, .b, .c -> 10;
+
+    // Arithmetic Operators
+    adad .result -> 10 + 5;
+    .result -> .result - 2;
+    .result -> .result * 3;
+    .result -> .result / 2;
+    .result -> .result % 2;
+    .result -> (.age + 10) * 2;
+
+    // String concatenation
+    jumla .message -> "Hello " + "World";
+
+    // IF - ELSE IF - ELSE
+    shart(.age >= 18){
+        ikhraj("Adult");
+    }
+    mutabadil(.age == 18){
+        ikhraj("Exactly 18");
+    }
+    degar{
+        ikhraj("Child");
+    }
+
+    // Relational Operators
+    shart(.age == 20){
+        ikhraj("Equal");
+    }
+
+    shart(.age != 25){
+        ikhraj("Not Equal");
+    }
+
+    shart(.age < 30){
+        ikhraj("Less");
+    }
+
+    shart(.age > 10){
+        ikhraj("Greater");
+    }
+
+    shart(.age <= 20){
+        ikhraj("Less or Equal");
+    }
+
+    shart(.age >= 18){
+        ikhraj("Greater or Equal");
+    }
+
+    // Logical Operators
+    shart(.age > 18 & .count < 10){
+        ikhraj("AND condition");
+    }
+
+    shart(.age == 20 | .count == 5){
+        ikhraj("OR condition");
+    }
+
+    shart(!.age == 0){
+        ikhraj("NOT condition");
+    }
+
+    // Loop: initialization ; condition ; counter
+    dohrao(.count -> 0; .count < 10; .count -> .count + 1){
+        ikhraj(.count);
+    }
+
+    // Input
+    indraj("Enter your name");
+
+    // Output
+    ikhraj(.name);
+    ikhraj("Hello World");
+    ikhraj(.age, .count, .price);
+
+}
+
+ikhtitam
