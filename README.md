@@ -29,7 +29,7 @@ COMPILER_CODES/
 1. Clone the repository:
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/wajeeha-batool2005/Compiler
    ```
 
 2. Navigate to the project directory:
